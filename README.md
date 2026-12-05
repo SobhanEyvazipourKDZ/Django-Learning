@@ -33,7 +33,7 @@ It includes project setup, virtual environment configuration, dependency managem
 
 The project follows Django's standard project organization, with separate configuration modules for different environments.
 
-    mysite/
+    django-learning/
     │
     ├── manage.py
     ├── requirements.txt
@@ -54,7 +54,7 @@ Make sure Python and pip are installed on your system.
 
 Clone the repository:
 
-    git clone https://github.com/SobhanEyvazipourKDZ/mysite.git
+    git clone https://github.com/SobhanEyvazipourKDZ/django-learning.git
 
 Navigate to the project directory:
 
